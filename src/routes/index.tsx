@@ -45,11 +45,14 @@ function Home() {
   These illustrative financial statements describe the year ended December 31, 20X5.
 </p>
  <p>
-   Kissena Baked Goods is a bakery in{" "}
-  <a href="https://en.wikipedia.org/wiki/Astoria,_Queens"
-     target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
-    Astoria, Queens, New York
-  </a>. It sells a wholesale line and accepts custom cake orders, including weddings.
+   Kissena Baked Goods is a bakery in Astoria, Queens, New York. {" "}
+  <a href="https://db-sales-ten.vercel.app"
+     target="_blank" 
+     rel="noopener noreferrer" 
+     className="text-brand underline hover:text-ink"
+   > DB Sales
+  </a>
+  . It sells a wholesale line and accepts custom cake orders, including weddings.
   {" "}<span>(The location link opens a new tab.)</span>
 </p>
       </div>
